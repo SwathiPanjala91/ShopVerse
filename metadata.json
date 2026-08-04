@@ -1,0 +1,6 @@
+{
+  "name": "Shopverse E-Commerce",
+  "description": "A premier full-stack e-commerce platform featuring curated products, multi-category browsing, real-time cart, secure checkout, order management, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

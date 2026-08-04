@@ -379,21 +379,6 @@ CLIENT_URL=http://localhost:5173
 
 ---
 
-# 📷 Screenshots
-
-Add screenshots after completing the project.
-
-- Home Page
-- Product Catalog
-- Product Details
-- Shopping Cart
-- Checkout
-- User Dashboard
-- Admin Dashboard
-- Orders Page
-
----
-
 # 🔒 Security Features
 
 - JWT Authentication
